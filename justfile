@@ -8,7 +8,7 @@ OS := shell('uname')
 TOOLCHAIN_RELEASE_DATE := "2026.07.15"
 SPIKE_COMMIT_HASH := "8d3aef65b44e34d5c34c44ad01ab8cab033cbcbe"
 # Either a release or a weekly pre-release tag.
-SAIL_RISCV_RELEASE := "17.1"
+SAIL_RISCV_RELEASE := "0.17.1"
 
 TOOLCHAIN_URL := "https://github.com/riscv-collab/riscv-gnu-toolchain/releases/download/" + TOOLCHAIN_RELEASE_DATE + "/riscv64-elf-ubuntu-22.04-gcc.tar.xz"
 SAIL_RISCV_DOWNLOAD_URL := "https://github.com/riscv/sail-riscv/releases/download/" + SAIL_RISCV_RELEASE + "/sail-riscv-" + OS + "-" + ARCH + ".tar.gz"
