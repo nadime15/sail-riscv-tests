@@ -5,7 +5,7 @@ OS := shell('uname')
 
 # NOTE: Not every release of this toolchain comes with the vector extension enabled.
 # This must be manually verified for each release.
-TOOLCHAIN_RELEASE_DATE := "2026.07.15"
+TOOLCHAIN_RELEASE_DATE := "2026.10.29"
 SPIKE_COMMIT_HASH := "8d3aef65b44e34d5c34c44ad01ab8cab033cbcbe"
 # Either a release or a weekly pre-release tag.
 SAIL_RISCV_RELEASE := "0.17.1"
@@ -28,7 +28,7 @@ Hypervisor_Svinval Hypervisor_Svnapot Hypervisor_Svpbmt \
 Sha Shgatpa Shcounterenw Shlcofideleg \
 Shtvala Shvsatpa Shvstvala Shvstvecd \
 Hypervisor_Smmpm Hypervisor_Smnpm Hypervisor_Ssnpm \
-Hypervisor_Smcntrpmf Hypervisor_Ssqosid Hypervisor_Zkr \
+Hypervisor_Smcntrpmf Hypervisor_Ssqosid \
 Hypervisor_Zicbom Hypervisor_Zicbop Hypervisor_Zicboz \
 Hypervisor_Zicfilp Hypervisor_Zicfiss \
 Hypervisor_PMP Hypervisor_Ssccfg Hypervisor_Sscofpmf \
@@ -36,6 +36,8 @@ Hypervisor_Vector Hypervisor_Zaamo Hypervisor_Zabha \
 Hypervisor_Zacas Hypervisor_Zalasr Hypervisor_Zalrsc \
 Hypervisor_Zawrs Hypervisor_Zca Hypervisor_Zicntr \
 Hypervisor_Zihintntl Hypervisor_Zihpm"
+# Hypervisor_Zkr is excluded for now due to build issues until fixed, see:
+# https://github.com/XUANTIE-RV/damo-rv-priv-ats/pull/41
 RELEASE_DOWNLOAD_URL := "https://github.com/riscv-software-src/sail-riscv-tests/releases/download"
 
 default:
